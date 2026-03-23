@@ -1,2 +1,0 @@
-hello again from names2.txt
-
